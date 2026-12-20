@@ -68465,6 +68465,11 @@ PUBLIC ?GetClassSize@IntegrateMoveCommand@player@app@@UEAA_KXZ
     mov rax, 014089bc10h
     jmp rax
 
+PUBLIC ?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ
+?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ:
+    mov rax, 014089bc20h
+    jmp rax
+
 PUBLIC ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01408a1590h
@@ -83390,6 +83395,11 @@ PUBLIC ?SetController@Vibration@hid@hh@@UEAA_NIII@Z
     mov rax, 0140b1b010h
     jmp rax
 
+PUBLIC ?getNumPreferredPenetrationDirections@btConvexInternalShape@@UEBAHXZ
+?getNumPreferredPenetrationDirections@btConvexInternalShape@@UEBAHXZ:
+    mov rax, 0140b1b010h
+    jmp rax
+
 PUBLIC ?GetModelGatherBufferSize@RenderingEngine@gfx@hh@@UEAAIXZ
 ?GetModelGatherBufferSize@RenderingEngine@gfx@hh@@UEAAIXZ:
     mov rax, 0140b1b010h
@@ -83682,6 +83692,11 @@ PUBLIC ?GetGUID@DvNodeBase@dv@hh@@QEAAPEADXZ
 
 PUBLIC ?GetGUID@DvNodeBase@dv@hh@@QEBAPEADXZ
 ?GetGUID@DvNodeBase@dv@hh@@QEBAPEADXZ:
+    mov rax, 0140b78e20h
+    jmp rax
+
+PUBLIC ?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ
+?getLocalScaling@btConvexInternalShape@@UEBAAEBVbtVector3@@XZ:
     mov rax, 0140b78e20h
     jmp rax
 
@@ -87555,9 +87570,119 @@ PUBLIC ?PVCL_UnkFunc3@PhysicsPickedObjectViewer@physics@hh@@UEAAXXZ
     mov rax, 0140c00a30h
     jmp rax
 
+PUBLIC ?PM_UnkFunc10@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc10@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 0140c07060h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc2@ResPhysicsMeshBullet@physics@hh@@UEAA_NHH_J@Z
+?PM_UnkFunc2@ResPhysicsMeshBullet@physics@hh@@UEAA_NHH_J@Z:
+    mov rax, 0140c07190h
+    jmp rax
+
+PUBLIC ?CreateId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIIAEAI@Z
+?CreateId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIIAEAI@Z:
+    mov rax, 0140c07190h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc1@ResPhysicsMeshBullet@physics@hh@@UEAA_NH_J0@Z
+?PM_UnkFunc1@ResPhysicsMeshBullet@physics@hh@@UEAA_NH_J0@Z:
+    mov rax, 0140c07250h
+    jmp rax
+
+PUBLIC ?ResolveId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z
+?ResolveId@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAI0@Z:
+    mov rax, 0140c07250h
+    jmp rax
+
+PUBLIC ?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NHAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z
+?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEAA_NHAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z:
+    mov rax, 0140c07790h
+    jmp rax
+
+PUBLIC ?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z
+?GetDimensionsAndWorldPosition@ResPhysicsMeshBullet@physics@hh@@UEBA_NIAEAUDimensions@ResPhysicsMesh@23@PEAUWorldPosition@fnd@3@@Z:
+    mov rax, 0140c07790h
+    jmp rax
+
+PUBLIC ?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEAA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z
+?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEAA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z:
+    mov rax, 0140c07b10h
+    jmp rax
+
+PUBLIC ?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEBA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z
+?GetMeshInfo@ResPhysicsMeshBullet@physics@hh@@UEBA_NAEAV?$MoveArray@PEAUMeshInfo@ResPhysicsMesh@physics@hh@@@ut@csl@@PEAVIAllocator@fnd@6@@Z:
+    mov rax, 0140c07b10h
+    jmp rax
+
+PUBLIC ?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z
+?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z:
+    mov rax, 0140c09050h
+    jmp rax
+
+PUBLIC ?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z
+?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z:
+    mov rax, 0140c09050h
+    jmp rax
+
+PUBLIC ?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHH@Z
+?GetUnk@ResPhysicsMeshBullet@physics@hh@@UEAAHH@Z:
+    mov rax, 0140c090d0h
+    jmp rax
+
+PUBLIC ?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHI@Z
+?GetLayer@ResPhysicsMeshBullet@physics@hh@@UEBAHI@Z:
+    mov rax, 0140c090d0h
+    jmp rax
+
 PUBLIC ?GetTypeInfo@ResPhysicsMesh@resources@heur@@SAPEBUResourceTypeInfo@fnd@hh@@XZ
 ?GetTypeInfo@ResPhysicsMesh@resources@heur@@SAPEBUResourceTypeInfo@fnd@hh@@XZ:
     mov rax, 0140c09500h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHII@Z:
+    mov rax, 0140c09510h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHII@Z:
+    mov rax, 0140c09510h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHH@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEAAHH@Z:
+    mov rax, 0140c09620h
+    jmp rax
+
+PUBLIC ?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHI@Z
+?GetFaceType@ResPhysicsMeshBullet@physics@hh@@UEBAHI@Z:
+    mov rax, 0140c09620h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NXZ
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NXZ:
+    mov rax, 0140c0a340h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NH@Z
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NH@Z:
+    mov rax, 0140c0a370h
+    jmp rax
+
+PUBLIC ?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NI@Z
+?IsConvex@ResPhysicsMeshBullet@physics@hh@@UEBA_NI@Z:
+    mov rax, 0140c0a370h
+    jmp rax
+
+PUBLIC ?Load@ResPhysicsMeshBullet@physics@hh@@UEAAXPEAX_K@Z
+?Load@ResPhysicsMeshBullet@physics@hh@@UEAAXPEAX_K@Z:
+    mov rax, 0140c0a410h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc12@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc12@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 0140c0a7f0h
     jmp rax
 
 PUBLIC ?UnkFunc16@OcclusionCullingViewJob@needle@hh@@UEAAIXZ
@@ -87605,6 +87730,11 @@ PUBLIC ?Start@PostEffectPipelineJob@needle@hh@@UEAAXAEBURenderJobContext@23@@Z
     mov rax, 0140c0b710h
     jmp rax
 
+PUBLIC ?getAnisotropicRollingFrictionDirection@btCollisionShape@@UEBA?AVbtVector3@@XZ
+?getAnisotropicRollingFrictionDirection@btCollisionShape@@UEBA?AVbtVector3@@XZ:
+    mov rax, 0140c0b720h
+    jmp rax
+
 PUBLIC ?UnkFunc8@AnimationControlPxd@anim@hh@@UEBAMXZ
 ?UnkFunc8@AnimationControlPxd@anim@hh@@UEBAMXZ:
     mov rax, 0140c0b7e0h
@@ -87615,8 +87745,18 @@ PUBLIC ?GetPlaybackSpeed@AnimationControlPxd@anim@hh@@UEBAMXZ
     mov rax, 0140c0b7e0h
     jmp rax
 
+PUBLIC ?getMargin@btConvexInternalShape@@UEBAMXZ
+?getMargin@btConvexInternalShape@@UEBAMXZ:
+    mov rax, 0140c0b7e0h
+    jmp rax
+
 PUBLIC ?SetPlaybackSpeed@AnimationControlPxd@anim@hh@@UEAAXM@Z
 ?SetPlaybackSpeed@AnimationControlPxd@anim@hh@@UEAAXM@Z:
+    mov rax, 0140c0b9f0h
+    jmp rax
+
+PUBLIC ?setMargin@btConvexInternalShape@@UEAAXM@Z
+?setMargin@btConvexInternalShape@@UEAAXM@Z:
     mov rax, 0140c0b9f0h
     jmp rax
 
@@ -87963,6 +88103,96 @@ PUBLIC ?Create@GOCSoftBody@gocs@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ?Create@GOCSoftBody@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCSoftBody@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 0140c28390h
+    jmp rax
+
+PUBLIC ?getBoundingSphere@btCollisionShape@@UEBAXAEAVbtVector3@@AEAM@Z
+?getBoundingSphere@btCollisionShape@@UEBAXAEAVbtVector3@@AEAM@Z:
+    mov rax, 0140c3b330h
+    jmp rax
+
+PUBLIC ?getAngularMotionDisc@btCollisionShape@@UEBAMXZ
+?getAngularMotionDisc@btCollisionShape@@UEBAMXZ:
+    mov rax, 0140c3b420h
+    jmp rax
+
+PUBLIC ?getContactBreakingThreshold@btCollisionShape@@UEBAMM@Z
+?getContactBreakingThreshold@btCollisionShape@@UEBAMM@Z:
+    mov rax, 0140c3b470h
+    jmp rax
+
+PUBLIC ?serializeSingleShape@btCollisionShape@@UEBAXPEAVbtSerializer@@@Z
+?serializeSingleShape@btCollisionShape@@UEBAXPEAVbtSerializer@@@Z:
+    mov rax, 0140c3b6e0h
+    jmp rax
+
+PUBLIC ?getAabbSlow@btConvexInternalShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z
+?getAabbSlow@btConvexInternalShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z:
+    mov rax, 0140c3c850h
+    jmp rax
+
+PUBLIC ?batchedUnitVectorGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBAXPEBVbtVector3@@PEAV2@H@Z
+?batchedUnitVectorGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBAXPEBVbtVector3@@PEAV2@H@Z:
+    mov rax, 0140c40240h
+    jmp rax
+
+PUBLIC ?project@btConvexHullShape@@UEBAXAEBVbtTransform@@AEBVbtVector3@@AEAM2AEAV3@3@Z
+?project@btConvexHullShape@@UEBAXAEBVbtTransform@@AEBVbtVector3@@AEAM2AEAV3@3@Z:
+    mov rax, 0140c40390h
+    jmp rax
+
+PUBLIC ?getNumVertices@btConvexHullShape@@UEBAHXZ
+?getNumVertices@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140c404d0h
+    jmp rax
+
+PUBLIC ?getNumEdges@btConvexHullShape@@UEBAHXZ
+?getNumEdges@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140c404e0h
+    jmp rax
+
+PUBLIC ?getEdge@btConvexHullShape@@UEBAXHAEAVbtVector3@@0@Z
+?getEdge@btConvexHullShape@@UEBAXHAEAVbtVector3@@0@Z:
+    mov rax, 0140c404f0h
+    jmp rax
+
+PUBLIC ?getVertex@btConvexHullShape@@UEBAXHAEAVbtVector3@@@Z
+?getVertex@btConvexHullShape@@UEBAXHAEAVbtVector3@@@Z:
+    mov rax, 0140c40560h
+    jmp rax
+
+PUBLIC ?getNumPlanes@btConvexHullShape@@UEBAHXZ
+?getNumPlanes@btConvexHullShape@@UEBAHXZ:
+    mov rax, 0140c40590h
+    jmp rax
+
+PUBLIC ?setLocalScaling@btConvexHullShape@@UEAAXAEBVbtVector3@@@Z
+?setLocalScaling@btConvexHullShape@@UEAAXAEBVbtVector3@@@Z:
+    mov rax, 0140c405c0h
+    jmp rax
+
+PUBLIC ?serialize@btConvexHullShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z
+?serialize@btConvexHullShape@@UEBAPEBDPEAXPEAVbtSerializer@@@Z:
+    mov rax, 0140c405e0h
+    jmp rax
+
+PUBLIC ?getName@btConvexHullShape@@UEBAPEBDXZ
+?getName@btConvexHullShape@@UEBAPEBDXZ:
+    mov rax, 0140c407a0h
+    jmp rax
+
+PUBLIC ?initializePolyhedralFeatures@btPolyhedralConvexShape@@UEAA_NH@Z
+?initializePolyhedralFeatures@btPolyhedralConvexShape@@UEAA_NH@Z:
+    mov rax, 0140c629c0h
+    jmp rax
+
+PUBLIC ?setPolyhedralFeatures@btPolyhedralConvexShape@@UEAAXAEAVbtConvexPolyhedron@@@Z
+?setPolyhedralFeatures@btPolyhedralConvexShape@@UEAAXAEAVbtConvexPolyhedron@@@Z:
+    mov rax, 0140c63400h
+    jmp rax
+
+PUBLIC ?calculateLocalInertia@btPolyhedralConvexShape@@UEBAXMAEAVbtVector3@@@Z
+?calculateLocalInertia@btPolyhedralConvexShape@@UEBAXMAEAVbtVector3@@@Z:
+    mov rax, 0140c639b0h
     jmp rax
 
 PUBLIC ??0SetupInfo@PathManager@path@hh@@QEAA@XZ
@@ -176615,6 +176845,21 @@ PUBLIC ?Create@ResPhysicsMesh@resources@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@
     mov rax, 014e5f94f0h
     jmp rax
 
+PUBLIC ??_DResPhysicsMeshBullet@physics@hh@@QEAAXXZ
+??_DResPhysicsMeshBullet@physics@hh@@QEAAXXZ:
+    mov rax, 014e60e3b0h
+    jmp rax
+
+PUBLIC ?PM_UnkFunc11@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z
+?PM_UnkFunc11@ResPhysicsMeshBullet@physics@hh@@UEAA_J_J@Z:
+    mov rax, 014e61eda0h
+    jmp rax
+
+PUBLIC ?Unload@ResPhysicsMeshBullet@physics@hh@@UEAAXXZ
+?Unload@ResPhysicsMeshBullet@physics@hh@@UEAAXXZ:
+    mov rax, 014e620f70h
+    jmp rax
+
 PUBLIC ?Create@MaterialDataList@ResHeightField@physics@hh@@SAPEAV1234@PEAVIAllocator@fnd@csl@@@Z
 ?Create@MaterialDataList@ResHeightField@physics@hh@@SAPEAV1234@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014e641760h
@@ -176858,6 +177103,31 @@ PUBLIC ?Create@GOCCollisionCache@gocs@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 PUBLIC ?Create@GOCCollisionCache@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCCollisionCache@gocs@heur@@SAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 014e8c1090h
+    jmp rax
+
+PUBLIC ??0btConvexHullShape@@QEAA@PEBMHH@Z
+??0btConvexHullShape@@QEAA@PEBMHH@Z:
+    mov rax, 014ea45ba0h
+    jmp rax
+
+PUBLIC ?localGetSupportingVertex@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z
+?localGetSupportingVertex@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z:
+    mov rax, 014ea56a00h
+    jmp rax
+
+PUBLIC ?localGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z
+?localGetSupportingVertexWithoutMargin@btConvexHullShape@@UEBA?AVbtVector3@@AEBV2@@Z:
+    mov rax, 014ea57db0h
+    jmp rax
+
+PUBLIC ??_DbtConvexHullShape@@QEAAXXZ
+??_DbtConvexHullShape@@QEAAXXZ:
+    mov rax, 014ea59990h
+    jmp rax
+
+PUBLIC ?getAabb@btPolyhedralConvexAabbCachingShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z
+?getAabb@btPolyhedralConvexAabbCachingShape@@UEBAXAEBVbtTransform@@AEAVbtVector3@@1@Z:
+    mov rax, 014eb7b170h
     jmp rax
 
 PUBLIC ??_DPathManager@path@hh@@QEAAXXZ
