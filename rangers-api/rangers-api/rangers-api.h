@@ -328,6 +328,7 @@ namespace rangerssdk::ucsl {
 #include "Hedgehog/Needle/ShaderReflection.h"
 
 #include "Hedgehog/Needle/NeedleResContainer.h"
+#include "Hedgehog/Needle/NeedleResourceArchive.h"
 #include "Hedgehog/Needle/SceneParamContainer.h"
 #include "Hedgehog/Needle/RenderProperty.h"
 #include "Hedgehog/Needle/RenderingDeviceContext.h"
@@ -1528,10 +1529,13 @@ namespace rangerssdk::ucsl {
 #include "Application/ObjFishingBig.h"
 #include "Application/ObjStartPosition.h"
 #include "Application/ObjThornBall.h"
+#include "Application/ObjThorn.h"
 #include "Application/ObjParticleBase.h"
 #include "Application/ObjReactiveTest.h"
 #include "Application/ObjBlockObjectTest.h"
 #include "Application/ObjKodamaMasterKing.h"
+#include "Application/ObjKodamaElder.h"
+#include "Application/ObjKodamaHermit.h"
 #include "Application/ObjWarpTrigger.h"
 #include "Application/CharacterRbTest.h"
 

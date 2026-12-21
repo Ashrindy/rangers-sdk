@@ -48,10 +48,31 @@ namespace hh::pba{
         void RemoveListener(PbaManagerListener* listener);
     };
 
+    class PbaCollisionFilter {
+    public:
+        class OverlapFilterCallback : public btOverlapFilterCallback {
+        public:
+            virtual bool needBroadphaseCollision(btBroadphaseProxy* proxy0, btBroadphaseProxy* proxy1) const override;
+        };
+    };
+
+    class GOCPhysicalAnimationBullet;
     class PbaManagerBullet : public PbaManager{
     public:
-        csl::ut::MoveArray<void*> unk201;
-        void* overlapFilterCallbackVftable;
+        class WorldData : public fnd::ReferencedObject {
+        public:
+            btDefaultCollisionConfiguration* collisionConfig;
+            btCollisionDispatcher* collisionDispatcher;
+            btDbvtBroadphase* dbvtBroadphase;
+            int64_t sequentialImpulseConstraintSolver;
+            int64_t defaultSoftBodySolver;
+            btDiscreteDynamicsWorld* dynamicsWorld;
+
+            WorldData(GOCPhysicalAnimationBullet* goc);
+        };
+
+        csl::ut::PointerMap<GOCPhysicalAnimationBullet*, fnd::Reference<WorldData>> worldDatas;
+        PbaCollisionFilter::OverlapFilterCallback overlapFilterCallback;
 
         GAMESERVICE_CLASS_DECLARATION(PbaManagerBullet)
         
@@ -61,5 +82,7 @@ namespace hh::pba{
         virtual void RemovePhysicsWorld(physics::PhysicsWorld* physicsWorld) {}
         virtual void UnkFunc13() {}
         virtual void UnkFunc14() {}
+
+        btDiscreteDynamicsWorld* GetWorld(GOCPhysicalAnimationBullet* goc);
     };
 }

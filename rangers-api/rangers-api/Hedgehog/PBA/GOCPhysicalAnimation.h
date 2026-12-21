@@ -38,12 +38,13 @@ namespace hh::pba{
         bool isRagdoll;
         bool enabled;
         bool isActive; // or maybe isBlending? This gets set to true if PBA should be applied according to masks when gocAnimationSingle is an animator, and to true if gocAnimationSingle is non-null but not an animator
+        bool hasPhysSkelBind;
         float speed;
         float minimumBoneWeight;
         csl::ut::MoveArray<float> boneWeights;
         csl::math::Transform csl__math__transform160;
         csl::math::Transform csl__math__transform4190;
-        int32_t dword1C0;
+        int32_t maxPersistentBulletPoolSize;
         int64_t qword1C8;
         csl::math::Vector3 positionOffset;
         csl::math::Vector3 windVelocity;
@@ -218,6 +219,7 @@ namespace hh::pba{
         virtual void UpdateSoftBody(int index, const SoftBody& softBody) override;
 
         void Setup(const SetupInfo& setupInfo);
+        void SetEnabled(bool enabled);
 
     private:
         btRigidBody* GetRootRigidBody();
