@@ -61,16 +61,19 @@ namespace hh::physics {
             }
         };
 
-        virtual bool GetMeshInfo(csl::ut::MoveArray<MeshInfo*>& meshInfos, csl::fnd::IAllocator* allocator) = 0;
-        virtual bool PM_UnkFunc1(int packedId, int64_t a3, int64_t a4) = 0;
-        virtual bool PM_UnkFunc2(int a2, int a3, int64_t a4) = 0;
-        virtual bool GetDimensionsAndWorldPosition(int packedId, Dimensions& dimensions, hh::fnd::WorldPosition* childPosition = nullptr) = 0;
-        virtual int GetFaceType(int packedId) = 0;
-        virtual int GetFaceType(unsigned int shapeIndex, unsigned int faceIndex) = 0;
-        virtual int GetUnk(int packedId) = 0;
-        virtual int GetUnk(unsigned int shapeIndex, unsigned int unused = 0) = 0;
+        static void UnpackId(unsigned int id, unsigned int& shapeIndex, unsigned int& faceIndex);
+        static unsigned int PackId(unsigned int shapeIndex, unsigned int faceIndex);
+
+        virtual bool GetMeshInfo(csl::ut::MoveArray<MeshInfo*>& meshInfos, csl::fnd::IAllocator* allocator) const = 0;
+        virtual bool ResolveId(unsigned int id, unsigned int& shapeIndex, unsigned int& faceIndex) const = 0;
+        virtual bool CreateId(unsigned int shapeIndex, unsigned int faceIndex, unsigned int& id) const = 0;
+        virtual bool GetDimensionsAndWorldPosition(unsigned int id, Dimensions& dimensions, hh::fnd::WorldPosition* childPosition = nullptr) const = 0;
+        virtual int GetFaceType(unsigned int id) const = 0;
+        virtual int GetFaceType(unsigned int shapeIndex, unsigned int faceIndex) const = 0;
+        virtual int GetLayer(unsigned int id) const = 0;
+        virtual int GetLayer(unsigned int shapeIndex, unsigned int faceIndex = 0) const = 0;
         virtual bool IsConvex() const = 0;
-        virtual bool IsConvex(int packedId) const = 0;
+        virtual bool IsConvex(unsigned int id) const = 0;
         virtual int64_t PM_UnkFunc10(int64_t a2) = 0;
         virtual int64_t PM_UnkFunc11(int64_t a2) = 0;
         virtual int64_t PM_UnkFunc12(int64_t a2) = 0;
@@ -80,9 +83,9 @@ namespace hh::physics {
 
     class ResPhysicsMeshBullet : public ResPhysicsMesh {
     public:
-        csl::ut::InplaceMoveArray<btCompoundShape*, 1> compoundShapes;
-        csl::ut::MoveArray<csl::ut::MoveArray<int>> faceTypes;
-        csl::ut::PointerMap<btCollisionShape*, csl::ut::MoveArray<int>*> shapesFaceTypes;
+        csl::ut::InplaceMoveArray<btCollisionShape*, 1> collisionShapes;
+        csl::ut::MoveArray<csl::ut::MoveArray<int>> faceMaterials;
+        csl::ut::PointerMap<btCollisionShape*, csl::ut::MoveArray<int>*> shapesFaceMaterials;
         csl::ut::MoveArray<int64_t> unk3; // uses BtAllocator
         csl::ut::MoveArray<int64_t> unk4; // uses BtAllocator
         csl::ut::MoveArray<int64_t> unk5;
@@ -92,16 +95,16 @@ namespace hh::physics {
         virtual void Unload() override;
 
         // packedId is first 12 bits index of the child, and the rest is an index idx
-        virtual bool GetMeshInfo(csl::ut::MoveArray<MeshInfo*>& meshInfos, csl::fnd::IAllocator* allocator) override;
-        virtual bool PM_UnkFunc1(int a2, int64_t a3, int64_t a4) override;
-        virtual bool PM_UnkFunc2(int a2, int a3, int64_t a4) override;
-        virtual bool GetDimensionsAndWorldPosition(int packedId, Dimensions& dimensions, hh::fnd::WorldPosition* childPosition = nullptr) override;
-        virtual int GetFaceType(int packedId) override;
-        virtual int GetFaceType(unsigned int shapeIndex, unsigned int faceIndex) override;
-        virtual int GetUnk(int packedId) override;
-        virtual int GetUnk(unsigned int shapeIndex, unsigned int unused = 0) override;
+        virtual bool GetMeshInfo(csl::ut::MoveArray<MeshInfo*>& meshInfos, csl::fnd::IAllocator* allocator) const override;
+        virtual bool ResolveId(unsigned int id, unsigned int& shapeIndex, unsigned int& faceIndex) const override;
+        virtual bool CreateId(unsigned int shapeIndex, unsigned int faceIndex, unsigned int& id) const override;
+        virtual bool GetDimensionsAndWorldPosition(unsigned int id, Dimensions& dimensions, hh::fnd::WorldPosition* childPosition = nullptr) const override;
+        virtual int GetFaceType(unsigned int id) const override;
+        virtual int GetFaceType(unsigned int shapeIndex, unsigned int faceIndex) const override;
+        virtual int GetLayer(unsigned int id) const override;
+        virtual int GetLayer(unsigned int shapeIndex, unsigned int faceIndex = 0) const override;
         virtual bool IsConvex() const override;
-        virtual bool IsConvex(int packedId) const override;
+        virtual bool IsConvex(unsigned int id) const override;
         virtual int64_t PM_UnkFunc10(int64_t a2) override;
         virtual int64_t PM_UnkFunc11(int64_t a2) override;
         virtual int64_t PM_UnkFunc12(int64_t a2) override;

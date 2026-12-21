@@ -12,7 +12,7 @@ namespace hh::physics {
             CYLINDER,
             MESH,
             HEIGHTFIELD,
-            SKINNED_MESH
+            SKINNED_MESH,
         };
 
         struct SphereParameters {

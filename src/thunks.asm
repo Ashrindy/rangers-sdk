@@ -69895,6 +69895,11 @@ PUBLIC ?GetClassSize@IntegrateMoveCommand@player@app@@UEAA_KXZ
     mov rax, 014089bc10h
     jmp rax
 
+PUBLIC ?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ
+?calculateSerializeBufferSize@btConvexHullShape@@UEBAHXZ:
+    mov rax, 014089bc20h
+    jmp rax
+
 PUBLIC ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@GOCPlayerEffect@player@app@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 01408a1590h
